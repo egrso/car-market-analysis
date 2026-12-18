@@ -10,6 +10,13 @@
 *.duckdb
 *.db
 
+# Power BI — в репозитории остаётся готовый отчёт .pbix
+/dashboard/*.pbip
+/dashboard/*.Report/
+/dashboard/*.SemanticModel/
+/dashboard/**/.pbi/
+/dashboard/~$*.pbix
+
 # Логи
 *.log
 
